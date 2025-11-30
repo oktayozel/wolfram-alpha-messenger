@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wolfram|Alpha: Computational Intelligence</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo-section">
+                <span class="logo-text">Wolfram<span class="logo-alpha">Alpha</span></span>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-link">UPGRADE TO PRO</button>
+                <button class="nav-link">APPS</button>
+                <button class="nav-link">TOUR</button>
+                <button class="sign-in-btn">Sign in</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+        <!-- Hero Section -->
+        <section class="hero-section" id="heroSection">
+            <p class="hero-subtitle">FROM THE MAKERS OF <span class="highlight">WOLFRAM LANGUAGE</span> AND <span class="highlight">MATHEMATICA</span></p>
+            <h1 class="hero-logo">
+                <span class="logo-wolfram">Wolfram</span><span class="logo-alpha-large">Alpha</span>
+            </h1>
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Enter what you want to calculate or know about" id="searchInput">
+                <button class="search-button" id="searchButton">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M9 2C5.146 2 2 5.146 2 9s3.146 7 7 7a6.959 6.959 0 004.574-1.719l5.223 5.222a1 1 0 101.414-1.414l-5.222-5.223A6.959 6.959 0 0016 9c0-3.854-3.146-7-7-7zm0 2c2.773 0 5 2.227 5 5s-2.227 5-5 5-5-2.227-5-5 2.227-5 5-5z"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Input Options -->
+            <div class="input-options">
+                <button class="option-btn active">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                        <path d="M2 3h12v2H2zm0 4h12v2H2zm0 4h12v2H2z"/>
+                    </svg>
+                    NATURAL LANGUAGE
+                </button>
+                <button class="option-btn">MATH INPUT</button>
+                <button class="option-btn">EXTENDED KEYBOARD</button>
+                <button class="option-btn">EXAMPLES</button>
+                <button class="option-btn">UPLOAD</button>
+                <button class="option-btn">RANDOM</button>
+            </div>
+
+            <p class="hero-description">Compute expert-level answers using Wolfram's breakthrough algorithms, knowledgebase and AI technology</p>
+        </section>
+
+        <!-- Categories Grid -->
+        <section class="categories-section">
+            <div class="category-column">
+                <h2 class="category-title">Mathematics ›</h2>
+                <div class="category-items">
+                    <button class="category-item">
+                        <span class="item-icon">📝</span>
+                        <span>Step-by-Step Solutions</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🔵</span>
+                        <span>Elementary Math</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">x²-1</span>
+                        <span>Algebra</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">📈</span>
+                        <span>Plotting & Graphics</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">∫</span>
+                        <span>Calculus & Analysis</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">📐</span>
+                        <span>Geometry</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">y''(x)</span>
+                        <span>Differential Equations</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">📊</span>
+                        <span>Statistics</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="category-column">
+                <h2 class="category-title">Science & Technology ›</h2>
+                <div class="category-items">
+                    <button class="category-item">
+                        <span class="item-icon">🔬</span>
+                        <span>Units & Measures</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">⚛️</span>
+                        <span>Physics</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🧪</span>
+                        <span>Chemistry</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">⚙️</span>
+                        <span>Engineering</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">💻</span>
+                        <span>Computational Sciences</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🌍</span>
+                        <span>Earth Sciences</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">💎</span>
+                        <span>Materials</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">✈️</span>
+                        <span>Transportation</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="category-column">
+                <h2 class="category-title">Society & Culture ›</h2>
+                <div class="category-items">
+                    <button class="category-item">
+                        <span class="item-icon">👤</span>
+                        <span>People</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🎨</span>
+                        <span>Arts & Media</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">📅</span>
+                        <span>Dates & Times</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">📝</span>
+                        <span>Words & Linguistics</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">💰</span>
+                        <span>Money & Finance</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🍎</span>
+                        <span>Food & Nutrition</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🏛️</span>
+                        <span>Political Geography</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">📚</span>
+                        <span>History</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="category-column">
+                <h2 class="category-title">Everyday Life ›</h2>
+                <div class="category-items">
+                    <button class="category-item">
+                        <span class="item-icon">💊</span>
+                        <span>Personal Health</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">💳</span>
+                        <span>Personal Finance</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🎁</span>
+                        <span>Surprises</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🎬</span>
+                        <span>Entertainment</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🏠</span>
+                        <span>Household Science</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🔢</span>
+                        <span>Household Math</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🎮</span>
+                        <span>Hobbies</span>
+                    </button>
+                    <button class="category-item">
+                        <span class="item-icon">🌐</span>
+                        <span>Today's World</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Page -->
+        <section class="results-page" id="resultsPage" style="display: none;">
+            <div class="results-header">
+                <div class="results-search-container">
+                    <input type="text" class="results-search-input" id="resultsSearchInput" placeholder="Enter what you want to calculate or know about">
+                    <button class="search-button" id="resultsSearchButton">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M9 2C5.146 2 2 5.146 2 9s3.146 7 7 7a6.959 6.959 0 004.574-1.719l5.223 5.222a1 1 0 101.414-1.414l-5.222-5.223A6.959 6.959 0 0016 9c0-3.854-3.146-7-7-7zm0 2c2.773 0 5 2.227 5 5s-2.227 5-5 5-5-2.227-5-5 2.227-5 5-5z"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="input-options">
+                    <button class="option-btn active">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M2 3h12v2H2zm0 4h12v2H2zm0 4h12v2H2z"/>
+                        </svg>
+                        NATURAL LANGUAGE
+                    </button>
+                    <button class="option-btn">MATH INPUT</button>
+                    <button class="option-btn">EXTENDED KEYBOARD</button>
+                    <button class="option-btn">EXAMPLES</button>
+                    <button class="option-btn">UPLOAD</button>
+                    <button class="option-btn">RANDOM</button>
+                </div>
+            </div>
+
+            <div class="results-content" id="resultsContent">
+                <!-- Results will be dynamically inserted here -->
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
